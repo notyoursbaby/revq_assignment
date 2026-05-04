@@ -1,0 +1,70 @@
+.navbar {
+  background: #1976d2;
+  padding: 15px 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+}
+
+.navbar .logo {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.navbar .logo:hover {
+  opacity: 0.8;
+}
+
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+}
+
+.home-page h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.home-page p {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.product-links {
+  display: flex;
+  gap: 15px;
+}
+
+.product-links a {
+  padding: 12px 24px;
+  background: white;
+  color: #667eea;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: transform 0.2s;
+}
+
+.product-links a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+  .home-page h1 {
+    font-size: 32px;
+  }
+  
+  .product-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
